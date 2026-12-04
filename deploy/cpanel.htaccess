@@ -1,0 +1,29 @@
+# Configuração para rever e integrar no .htaccess do public_html.
+RewriteEngine On
+
+# Deixar os desafios de certificados ao serviço de alojamento.
+RewriteRule ^\.well-known(?:/|$) - [L]
+
+# Usar sempre o nome público e HTTPS.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.clinicamedicyn\.pt$ [NC]
+RewriteRule ^ https://www.clinicamedicyn.pt%{REQUEST_URI} [R=301,L,NE]
+
+# Redirecionar acessos diretos às cópias HTML para o endereço público.
+RewriteCond %{THE_REQUEST} "\s/+index\.html[?\s]" [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^seo/((?:medicos/)?[a-z0-9-]+)\.html$ /$1 [R=301,L]
+
+# A pasta clinicas tambem serve imagens, pelo que a rota usa barra final.
+RewriteRule ^clinicas$ /clinicas/ [R=301,L]
+RewriteRule ^clinicas/$ seo/clinicas.html [END]
+
+# Normalizar apenas as rotas que existem no build.
+RewriteCond %{DOCUMENT_ROOT}/seo/$1.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)?)/$ /$1 [R=301,L]
+
+# Servir o HTML específico da rota, incluindo /clinicas (também pasta de imagens).
+RewriteCond %{DOCUMENT_ROOT}/seo/$1.html -f
+RewriteRule ^([a-z0-9-]+(?:/[a-z0-9-]+)?)$ seo/$1.html [END]
+
+ErrorDocument 404 /404.html

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "dia-mundial-da-saude-2026",
+    "title": "Dia Mundial da Saúde",
+    "date": "2026-04-07",
+    "excerpt": "No Dia Mundial da Saúde, reforçamos a importância da prevenção, do acompanhamento regular e de uma abordagem integrada ao bem-estar.",
+    "content": "Hoje assinala-se o Dia Mundial da Saúde, uma data dedicada à promoção da literacia em saúde, da prevenção e do acesso a cuidados de qualidade. Na Clínica Medicyn, acreditamos numa abordagem próxima, rigorosa e centrada em cada pessoa.",
+    "category": "health",
+    "mediaType": "image",
+    "image": "/images/news/dia-mundial-da-saude.png",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "id": "pascoa-2026",
+    "title": "Boa Páscoa",
+    "date": "2026-04-05",
+    "excerpt": "Desejamos uma Santa e Feliz Páscoa a todos os nossos pacientes, famílias e equipa clínica.",
+    "content": "Nesta época especial, a Clínica Medicyn deseja uma Páscoa serena e feliz a todos os pacientes, famílias e colaboradores.",
+    "category": "holiday",
+    "mediaType": "image",
+    "image": "/images/news/pascoa-2026.png",
+    "isPublished": true
+  },
+  {
+    "id": "alexandra-queiros-praca-da-alegria-2026",
+    "title": "Alexandra Queirós aborda saúde oral na RTP",
+    "date": "2026-04-06",
+    "excerpt": "A higienista oral Alexandra Queirós participou no programa Praça da Alegria, da RTP, numa conversa dedicada à importância da saúde oral e da prevenção.",
+    "content": "Em abril de 2026, Alexandra Queirós, higienista oral da Clínica Medicyn, esteve no programa Praça da Alegria, da RTP, onde partilhou a importância de manter bons hábitos de higiene oral ao longo do dia a dia. Durante a sua participação, destacou temas como a prevenção, a escovagem adequada e a relevância do acompanhamento regular para preservar a saúde oral. Esta presença reflete o compromisso da Clínica Medicyn com a promoção de informação clara, útil e acessível junto da população.",
+    "category": "clinic",
+    "mediaType": "image",
+    "image": "/images/news/alexandra-queiros-praca-alegria.jpg",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "id": "davide-carvalho-consultorio-porto-canal-2026",
+    "title": "Prof. Dr. Davide Carvalho fala sobre a Doença de Cushing no Porto Canal",
+    "date": "2026-04-08",
+    "excerpt": "O Prof. Dr. Davide Carvalho participou no programa Consultório, do Porto Canal, onde esclareceu vários aspetos relacionados com a Doença de Cushing.",
+    "content": "Em abril de 2026, o Prof. Dr. Davide Carvalho, da Clínica Medicyn, participou no programa Consultório, do Porto Canal, para abordar a Doença de Cushing. Ao longo da sua intervenção, explicou alguns dos principais sinais associados a esta patologia, a importância do diagnóstico atempado e a necessidade de acompanhamento clínico especializado. Esta participação reforça o contributo da Clínica Medicyn na divulgação de informação médica credível e relevante para a comunidade.",
+    "category": "clinic",
+    "mediaType": "image",
+    "image": "/images/news/davide-carvalho-porto-canal.png",
+    "isPublished": true,
+    "featured": true
+  },
+  {
+    "category": "holiday",
+    "image": "/cm-logo-completo.png",
+    "imageAlt": "Logótipo da Clínica Medicyn",
+    "id": "boas-festas-2026",
+    "title": "A equipa da Clínica Medicyn deseja-lhe Boas Festas",
+    "date": "2026-12-01",
+    "excerpt": "Toda a equipa da Clínica Medicyn deseja aos nossos utentes e às suas famílias um Feliz Natal e um Ano Novo com saúde, tranquilidade e bons momentos em família.",
+    "content": "Agradecemos a confiança que depositaram em nós ao longo do ano. Boas Festas!",
+    "imageFit": "contain",
+    "mediaType": "image",
+    "isPublished": true
+  },
+  {
+    "category": "event",
+    "image": "/images/news/davide-carvalho.jpg",
+    "imageAlt": "Retrato do Dr. Davide Carvalho",
+    "id": "davide-carvalho-congresso-portugues-obesidade-2026",
+    "title": "Dr. Davide Carvalho no 30.º Congresso Português de Obesidade",
+    "date": "2026-11-28",
+    "excerpt": "O Dr. Davide Carvalho participou no 30.º Congresso Português de Obesidade, que decorreu de 26 a 28 de novembro no Hotel Pestana Douro Riverside, no Porto.",
+    "content": "No último dia do congresso, moderou um encontro com especialistas sobre perda de peso e saúde metabólica, centrado no que o número na balança, por si só, não revela.",
+    "mediaType": "image",
+    "isPublished": true
+  },
+  {
+    "category": "event",
+    "image": "/images/news/davide-carvalho.jpg",
+    "imageAlt": "Retrato do Dr. Davide Carvalho",
+    "id": "davide-carvalho-congresso-spcna-2026",
+    "title": "Dr. Davide Carvalho no 20.º Congresso da SPCNA",
+    "date": "2026-11-07",
+    "excerpt": "O Dr. Davide Carvalho esteve presente no 20.º Congresso da Sociedade Portuguesa de Ciências da Nutrição e Alimentação, que decorreu nos dias 6 e 7 de novembro no Hospital das Forças Armadas, no Porto.",
+    "content": "O programa abordou temas como a obesidade, a nutrição clínica e hospitalar e o envelhecimento saudável.",
+    "mediaType": "image",
+    "isPublished": true
+  },
+  {
+    "category": "event",
+    "image": "/images/news/davide-carvalho.jpg",
+    "imageAlt": "Retrato do Dr. Davide Carvalho",
+    "id": "davide-carvalho-flaso-2026",
+    "title": "Dr. Davide Carvalho no Congresso Latino-Americano de Obesidade",
+    "date": "2026-10-31",
+    "excerpt": "O Dr. Davide Carvalho participou no XVI Congresso Latino-Americano de Obesidade, que decorreu de 28 a 31 de outubro em Salvador, no Brasil.",
+    "content": "O encontro reuniu especialistas de vários países para discutir a prevenção e o tratamento da obesidade. A cirurgia bariátrica e metabólica esteve entre os temas do programa científico.",
+    "mediaType": "image",
+    "isPublished": true
+  },
+  {
+    "category": "event",
+    "image": "/images/news/davide-carvalho.jpg",
+    "imageAlt": "Retrato do Dr. Davide Carvalho",
+    "id": "davide-carvalho-congresso-hipertensao-2026",
+    "title": "Dr. Davide Carvalho moderou mesa-redonda sobre diabetes",
+    "date": "2026-02-20",
+    "excerpt": "O Dr. Davide Carvalho moderou uma mesa-redonda sobre a escolha do tratamento da diabetes de acordo com o perfil de cada doente, no 20.º Congresso Português de Hipertensão e Risco Cardiovascular Global.",
+    "content": "A sessão incluiu a discussão de dois casos clínicos complexos. O congresso decorreu de 19 a 22 de fevereiro, no Algarve.",
+    "mediaType": "image",
+    "isPublished": true
+  },
+  {
+    "id": "alexandra-queiros-congresso-apho-2026",
+    "title": "Alexandra Queirós lidera organização do 25.º Congresso da APHO",
+    "date": "2026-04-28",
+    "excerpt": "Alexandra Queirós presidiu à comissão organizadora do 25.º Congresso da Associação Portuguesa de Higienistas Orais, que reuniu mais de 250 profissionais em Oeiras.",
+    "content": "Alexandra Queirós assumiu a presidência da comissão organizadora do 25.º Congresso da Associação Portuguesa de Higienistas Orais (APHO), realizado nos dias 23, 24 e 25 de abril de 2026, no Taguspark, em Oeiras. O congresso contou com a participação de mais de 250 higienistas orais, palestrantes de diferentes áreas e representantes da indústria farmacêutica e não farmacêutica. A coordenação de toda a organização esteve a cargo de Alexandra Queirós, apoiada por uma equipa dedicada, contribuindo para a concretização de um evento de referência na área da saúde oral em Portugal.",
+    "category": "event",
+    "mediaType": "image",
+    "image": "/images/news/alexandra-queiros-congresso-apho-2026.jpg",
+    "isPublished": true
+  }
+]

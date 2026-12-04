@@ -7,6 +7,11 @@ import anaPhoto from "../assets/doctors/ana-giao.jpg";
 import joaoPhoto from "../assets/doctors/joao-giao.jpg";
 import marisaPhoto from "../assets/doctors/marisa-meneses.jpg";
 import davidePhoto from "../assets/doctors/davide-carvalho.jpg";
+import nataliaPhoto from "../assets/doctors/natalia-vasconcelos.jpg";
+import catiaPhoto from "../assets/doctors/catia-dias.jpg";
+import jorgePhoto from "../assets/doctors/jorge-pedro.jpg";
+import alexandraPhoto from "../assets/doctors/alexandra-queiros.webp";
+import isabelPhoto from "../assets/doctors/isabel-brandao.png";
 
 export type Doctor = {
   id:
@@ -67,7 +72,7 @@ export const DOCTORS: Doctor[] = [
     specialties: ["dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Médica dentista da Clínica Medicyn, integrada na equipa de Medicina Dentária.",
-    photo: "",
+    photo: nataliaPhoto,
   },
   {
     id: "alexandra-queiros",
@@ -77,7 +82,7 @@ export const DOCTORS: Doctor[] = [
     specialties: ["dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Profissional de Higiene Oral da Clínica Medicyn, integrada no acompanhamento de saúde oral e prevenção.",
-    photo: "",
+    photo: alexandraPhoto,
   },
   {
     id: "davide-carvalho",
@@ -97,7 +102,7 @@ export const DOCTORS: Doctor[] = [
     specialties: ["endocrinologia"],
     clinics: ["porto"],
     bio: "Médico da área de Endocrinologia da Clínica Medicyn.",
-    photo: "",
+    photo: jorgePhoto,
   },
   {
     id: "isabel-brandao",
@@ -107,7 +112,7 @@ export const DOCTORS: Doctor[] = [
     specialties: ["psiquiatria"],
     clinics: ["porto"],
     bio: "Médica especialista em Psiquiatria, integrada nas outras especialidades da Clínica Medicyn.",
-    photo: "",
+    photo: isabelPhoto,
   },
   {
     id: "catia-dias",
@@ -117,6 +122,6 @@ export const DOCTORS: Doctor[] = [
     specialties: ["podologia"],
     clinics: ["porto"],
     bio: "Especialista em Podologia da Clínica Medicyn.",
-    photo: "",
+    photo: catiaPhoto,
   },
 ];

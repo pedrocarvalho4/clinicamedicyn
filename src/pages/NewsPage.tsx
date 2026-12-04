@@ -57,8 +57,8 @@ export default function NewsPage() {
               {item.mediaType === 'image' && item.image ? (
                 <img
                   src={item.image}
-                  alt={item.title}
-                  className="h-full w-full object-cover"
+                  alt={item.imageAlt ?? item.title}
+                  className={`h-full w-full ${item.imageFit === "contain" ? "object-contain p-6" : "object-cover"}`}
                 />
               ) : item.mediaType === 'youtube' && item.videoUrl ? (
                 <iframe

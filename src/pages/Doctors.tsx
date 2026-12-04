@@ -68,27 +68,6 @@ export default function Doctors() {
             <div className="mt-4 text-sm font-semibold text-emerald-700">
               Ver perfil →
             </div>
-            <div className="mt-2 flex flex-wrap gap-2">
-              {doctor.clinics.includes("porto") && (
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-800 ring-1 ring-emerald-200">
-                  Porto
-                </span>
-              )}
-
-              {doctor.clinics.includes("povoa") && (
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-800 ring-1 ring-emerald-200">
-                  Póvoa de Varzim
-                </span>
-              )}
-            </div>
-
-            <p className="mt-4 text-sm text-slate-600 line-clamp-4">
-              {doctor.bio}
-            </p>
-
-            <div className="mt-4 text-sm font-semibold text-emerald-700">
-              Ver perfil →
-            </div>
           </Link>
         ))}
       </div>

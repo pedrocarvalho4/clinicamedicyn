@@ -67,8 +67,8 @@ export default function NewsSection() {
             {latestNews.mediaType === "image" && latestNews.image ? (
               <img
                 src={latestNews.image}
-                alt={latestNews.title}
-                className="h-full w-full object-cover"
+                alt={latestNews.imageAlt ?? latestNews.title}
+                className={`h-full w-full ${latestNews.imageFit === "contain" ? "object-contain p-6" : "object-cover"}`}
               />
             ) : latestNews.mediaType === "youtube" && latestNews.videoUrl ? (
               <iframe
