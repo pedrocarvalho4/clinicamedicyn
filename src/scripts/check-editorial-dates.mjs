@@ -1,3 +1,4 @@
+import { eventsOn } from './calendar.mjs'
 import fs from 'node:fs/promises'
 
 const SOURCES_FILE = './src/data/editorial-sources.json'
@@ -138,12 +139,24 @@ async function fetchSource(source) {
 }
 
 async function main() {
-  const { month, day } = getTodayParts()
+  const today = getTodayParts()
+  const { month, day } = today
+  const events = JSON.parse(await fs.readFile('./src/data/editorial-events.json', 'utf8'))
+  const results = eventsOn(events, today).map(event => ({
+    ...event,
+    sourceId: event.id,
+    sourceName: event.source_name,
+    url: event.source_url,
+    matched: true,
+    score: 100,
+  }))
 
-  const rawSources = await fs.readFile(SOURCES_FILE, 'utf8')
-  const sources = JSON.parse(rawSources).filter((s) => s.enabled)
-
-  const results = []
+  // O calendário local funciona mesmo sem fontes externas configuradas.
+  const rawSources = await fs.readFile(SOURCES_FILE, 'utf8').catch(error => {
+    if (error.code === 'ENOENT') return '[]'
+    throw error
+  })
+  const sources = JSON.parse(rawSources).filter(s => s.enabled)
 
   for (const source of sources) {
     try {
@@ -184,7 +197,7 @@ async function main() {
   const output = {
     checkedAt: new Date().toISOString(),
     timezone: 'Europe/Lisbon',
-    today: { month, day },
+    today,
     hasMatch: matchedResults.length > 0,
     topMatch: matchedResults[0] ?? null,
     matches: matchedResults,

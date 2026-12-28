@@ -1,5 +1,5 @@
 export type SpecialtyId =
-  | "dentaria"
+  | "medicina-dentaria"
   | "endocrinologia"
   | "psiquiatria"
   | "podologia";
@@ -39,7 +39,7 @@ export const DOCTORS: Doctor[] = [
     name: "Ana Gião Carvalho",
     title: "Dra.",
     role: "Medicina Dentária",
-    specialties: ["dentaria"],
+    specialties: ["medicina-dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Licenciada em Medicina Dentária pela Universidade Fernando Pessoa. Possui formação avançada em Ortodontia, incluindo mestrado pelo ISCS-N (CESPU) e especialização pela Faculdade de Medicina Dentária da Universidade do Porto. Dedica-se ao diagnóstico, prevenção e tratamento ortodôntico, bem como à reabilitação dentária, conciliando prática clínica com formação contínua na área da medicina dentária.",
     photo: anaPhoto,
@@ -49,7 +49,7 @@ export const DOCTORS: Doctor[] = [
     name: "João Gião Carvalho",
     title: "Dr.",
     role: "Medicina Dentária",
-    specialties: ["dentaria"],
+    specialties: ["medicina-dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Médico dentista com atividade clínica focada no diagnóstico, prevenção e tratamento das principais patologias da saúde oral. Integra a equipa clínica da Medicyn na área da Medicina Dentária, acompanhando os pacientes em consultas de avaliação, cuidados preventivos e tratamentos dentários.",
     photo: joaoPhoto,
@@ -59,7 +59,7 @@ export const DOCTORS: Doctor[] = [
     name: "Marisa Meneses",
     title: "Dra.",
     role: "Medicina Dentária",
-    specialties: ["dentaria"],
+    specialties: ["medicina-dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Médica dentista dedicada à prestação de cuidados de saúde oral, com foco na prevenção, diagnóstico e tratamento das patologias dentárias mais comuns. Participa no acompanhamento clínico dos pacientes da Clínica Medicyn, contribuindo para abordagens terapêuticas personalizadas.",
     photo: marisaPhoto,
@@ -69,7 +69,7 @@ export const DOCTORS: Doctor[] = [
     name: "Natália Vasconcelos",
     title: "Dra.",
     role: "Medicina Dentária",
-    specialties: ["dentaria"],
+    specialties: ["medicina-dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Médica dentista da Clínica Medicyn, integrada na equipa de Medicina Dentária.",
     photo: nataliaPhoto,
@@ -79,7 +79,7 @@ export const DOCTORS: Doctor[] = [
     name: "Alexandra Queirós",
     title: "Dra.",
     role: "Higienista Oral",
-    specialties: ["dentaria"],
+    specialties: ["medicina-dentaria"],
     clinics: ["porto", "povoa"],
     bio: "Profissional de Higiene Oral da Clínica Medicyn, integrada no acompanhamento de saúde oral e prevenção.",
     photo: alexandraPhoto,

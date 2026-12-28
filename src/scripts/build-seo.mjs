@@ -1,37 +1,29 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { createServer } from "vite";
+import { pages, origin, brand, CLINICS, render } from "../../node_modules/.medicyn-ssr/render.js";
 
-const origin = "https://www.clinicamedicyn.pt";
-const brand = "Clínica Medicyn";
-const pages = [
-  ["/", "Clínica Medicyn | Medicina Dentária no Porto e na Póvoa de Varzim", "Medicina Dentária no Porto e na Póvoa de Varzim. Na unidade do Porto, consulte também Endocrinologia, Psiquiatria e Podologia."],
-  ["/clinicas/", "Clínicas no Porto e na Póvoa de Varzim | Clínica Medicyn", "Consulte as moradas, os contactos e as especialidades das unidades da Clínica Medicyn no Porto e na Póvoa de Varzim."],
-  ["/medicos", "Equipa Médica | Clínica Medicyn", "Conheça os profissionais da Clínica Medicyn e consulte as especialidades e as unidades onde cada profissional atende."],
-  ["/especialidades", "Especialidades | Clínica Medicyn", "Conheça as áreas de Medicina Dentária, Endocrinologia, Psiquiatria e Podologia da Clínica Medicyn."],
-  ["/acordos", "Acordos e Seguros | Clínica Medicyn", "Consulte os acordos e seguros da Clínica Medicyn."],
-  ["/noticias", "Notícias | Clínica Medicyn", "Acompanhe as notícias, campanhas e participações científicas da Clínica Medicyn."],
-];
-
-const vite = await createServer({ server: { middlewareMode: true, hmr: false }, appType: "custom" });
-try {
-  const { DOCTORS } = await vite.ssrLoadModule("/src/data/doctors.ts");
-  for (const doctor of DOCTORS) {
-    const { id, title, name, role, clinics } = doctor;
-    if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Perfil médico com ID inválido: ${id}`);
-    const location = clinics.map((clinic) => clinic === "porto" ? "Porto" : "Póvoa de Varzim").join(" e ");
-    pages.push([`/medicos/${id}`, `${title} ${name} | ${brand}`, `${title} ${name} — ${role}. Consulte o perfil e os contactos da Clínica Medicyn. Atendimento: ${location}.`]);
-  }
-} finally {
-  await vite.close();
-}
+const units = CLINICS.map(c =>
+  `- ${c.city} — ${c.address}. ${c.specialties.join(", ")}. Tel. +351 ${c.phone} · WhatsApp +351 ${c.whatsapp} · ${c.email}`
+);
+const links = pages.map(([path, title, description]) =>
+  `- [${title.split(" | ")[0]}](${origin}${path}): ${description}`
+);
+await writeFile("dist/llms.txt", [
+  `# ${brand}`, "",
+  "> Clínica de saúde em Portugal com unidades no Porto e na Póvoa de Varzim.", "",
+  "Para marcações e confirmação da cobertura de acordos, contacte a unidade pretendida.", "",
+  ...units, "",
+  "## Páginas da clínica", "", ...links, "",
+].join("\n"));
 
 const template = await readFile("dist/index.html", "utf8");
 const escapes = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" };
 const escapeMarkup = (value) => value.replace(/[&<>"]/g, (character) => escapes[character]);
 
 function renderHead(title, description, canonical) {
+  const path = canonical ? new URL(canonical).pathname : "/404.html";
   return template
+    .replace('<div id="root"></div>', () => `<div id="root" data-route="${path}">${render(path)}</div>`)
     .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeMarkup(title)}</title>`)
     .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/, () => `<meta name="description" content="${escapeMarkup(description)}" />`)
     .replace("</head>", () => canonical

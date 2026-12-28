@@ -40,6 +40,6 @@ export const CLINICS: Clinic[] = [
   },
 ];
 export const clinicImages = {
-  porto: "/clinicas/porto.jpg",
-  povoa: "/clinicas/povoa.jpg",
+  porto: "/clinicas/porto.webp",
+  povoa: "/clinicas/povoa.webp",
 } as const;

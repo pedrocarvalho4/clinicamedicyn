@@ -1,31 +1,13 @@
 import { Link } from "react-router-dom";
 import NewsSection from "../components/NewsSection";
 
-const heroImages = [
-  "/clinicas/porto.jpg",
-  "/clinicas/povoa.jpg",
-  "/clinicas/hero1.jpg",
-  "/clinicas/hero2.jpg",
-  "/clinicas/hero3.jpg",
-  "/clinicas/hero4.jpg",
-  "/clinicas/hero5.jpg",
-];
-
-const randomHeroImage =
-  heroImages[Math.floor(Math.random() * heroImages.length)];
-
 export default function Home() {
   return (
     <div>
       {/* HERO */}
       <div className="relative h-[320px] md:h-[420px] w-full overflow-hidden">
-        {/* <img
-          src={randomHeroImage}
-          alt="Clínica Medicyn"
-          className="h-full w-full object-cover"
-        />*/}
         <img
-          src="/hero.jpg"
+          src="/clinicas/povoa.webp" width={1000} height={389}
           alt="Clínica Medicyn"
           className="h-full w-full object-cover"
         />
@@ -45,7 +27,7 @@ export default function Home() {
 
             <div className="mt-6 flex flex-col sm:flex-row gap-3">
               <Link
-                to="/clinicas"
+                to="/clinicas/"
                 className="rounded-lg bg-emerald-600 px-6 py-3 font-semibold text-white hover:bg-emerald-700"
               >
                 Marcar Consulta
@@ -137,7 +119,7 @@ export default function Home() {
 
         <div className="mt-6 grid gap-6 md:grid-cols-2">
           <Link
-            to="/clinicas"
+            to="/clinicas/"
             className="rounded-xl border bg-white p-6 hover:bg-slate-50 transition"
           >
             <div className="text-lg font-semibold text-slate-900">Porto</div>
@@ -150,7 +132,7 @@ export default function Home() {
           </Link>
 
           <Link
-            to="/clinicas"
+            to="/clinicas/"
             className="rounded-xl border bg-white p-6 hover:bg-slate-50 transition"
           >
             <div className="text-lg font-semibold text-slate-900">

@@ -5,23 +5,25 @@
   "description": "React TypeScript on Replit, using Vite bundler",
   "scripts": {
     "dev": "vite",
-    "build": "tsc && vite build && node src/scripts/build-seo.mjs",
-    "preview": "vite preview"
+    "build": "tsc && vite build && vite build --ssr src/render.tsx --outDir node_modules/.medicyn-ssr && node src/scripts/build-seo.mjs",
+    "preview": "vite preview",
+    "test": "npm run build && node --test src/scripts/site.test.mjs",
+    "editorial": "node src/scripts/check-editorial-dates.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@types/react": "^18.0.15",
-    "@types/react-dom": "^18.0.6",
-    "@vitejs/plugin-react": "^2.0.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "react-router-dom": "^6.26.0",
-    "typescript": "^4.7.4",
-    "vite": "^3.0.4",
-    "tailwindcss": "^3.4.10",
-    "postcss": "^8.4.47",
-    "autoprefixer": "^10.4.20"
+    "@types/react": "^18.3.33",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "autoprefixer": "^10.7.1",
+    "postcss": "^8.5.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6"
   }
 }

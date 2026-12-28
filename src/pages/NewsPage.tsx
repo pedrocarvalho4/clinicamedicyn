@@ -1,38 +1,6 @@
-import { newsItems } from '../data/news';
-
-function formatDate(date: string) {
-  return new Intl.DateTimeFormat('pt-PT', {
-    day: '2-digit',
-    month: 'long',
-    year: 'numeric',
-  }).format(new Date(date));
-}
-
-function getYouTubeEmbedUrl(url: string) {
-  try {
-    const parsedUrl = new URL(url);
-
-    if (parsedUrl.hostname.includes('youtube.com')) {
-      const videoId = parsedUrl.searchParams.get('v');
-      return videoId ? `https://www.youtube.com/embed/${videoId}` : url;
-    }
-
-    if (parsedUrl.hostname.includes('youtu.be')) {
-      const videoId = parsedUrl.pathname.replace('/', '');
-      return videoId ? `https://www.youtube.com/embed/${videoId}` : url;
-    }
-
-    return url;
-  } catch {
-    return url;
-  }
-}
+import { publishedNews, categories, formatDate, getYouTubeEmbedUrl } from "../data/news";
 
 export default function NewsPage() {
-  const publishedNews = [...newsItems]
-    .filter((item) => item.isPublished)
-    .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-
   return (
     <section className="mx-auto max-w-6xl px-4 py-12">
       <div className="mb-10">
@@ -55,13 +23,13 @@ export default function NewsPage() {
           >
             <div className="aspect-[16/10] w-full bg-slate-100">
               {item.mediaType === 'image' && item.image ? (
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.image}
                   alt={item.imageAlt ?? item.title}
                   className={`h-full w-full ${item.imageFit === "contain" ? "object-contain p-6" : "object-cover"}`}
                 />
               ) : item.mediaType === 'youtube' && item.videoUrl ? (
-                <iframe
+                <iframe loading="lazy"
                   src={getYouTubeEmbedUrl(item.videoUrl)}
                   title={item.title}
                   className="h-full w-full"
@@ -79,7 +47,7 @@ export default function NewsPage() {
               <div className="mb-3 flex items-center gap-3 text-sm text-slate-500">
                 <span>{formatDate(item.date)}</span>
                 <span className="h-1 w-1 rounded-full bg-slate-300" />
-                <span className="capitalize">{item.category}</span>
+                <span className="capitalize">{categories[item.category]}</span>
               </div>
 
               <h2 className="text-xl font-semibold text-slate-900">

@@ -6,13 +6,11 @@ export default function Specialties() {
   const [searchParams] = useSearchParams();
   const area = searchParams.get("area");
 
-  const filteredSpecialties = area
-    ? SPECIALTIES.filter((specialty) => specialty.id === area)
-    : SPECIALTIES;
-
   const selectedSpecialty = SPECIALTIES.find(
-    (specialty) => specialty.id === area,
+    (specialty) => specialty.id === (area === "dentaria" ? "medicina-dentaria" : area),
   );
+
+  const filteredSpecialties = selectedSpecialty ? [selectedSpecialty] : SPECIALTIES;
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12">
@@ -38,7 +36,7 @@ export default function Specialties() {
       <div className="mt-8 space-y-8">
         {filteredSpecialties.map((specialty) => {
           const doctors = DOCTORS.filter((d) =>
-            specialty.doctorIds.includes(d.id),
+            d.specialties.includes(specialty.id),
           );
 
           return (

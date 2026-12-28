@@ -16,9 +16,9 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/80 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3">
-        <NavLink to="/" className="flex items-center">
+        <NavLink to="/" onClick={() => setIsOpen(false)} className="flex items-center">
           <img
-            src="/cm-logo-completo.png"
+            src="/cm-logo-completo.webp" width={1200} height={593}
             alt="Clínica Medicyn"
             className="h-12 w-auto object-contain"
           />
@@ -30,7 +30,7 @@ export default function Navbar() {
             Início
           </NavLink>
           <NavLink
-            to="/clinicas"
+            to="/clinicas/"
             className={({ isActive }) => navClass(isActive)}
           >
             Clínicas
@@ -60,7 +60,8 @@ export default function Navbar() {
           type="button"
           className="rounded-lg p-2 text-slate-700 hover:bg-slate-100 md:hidden"
           onClick={() => setIsOpen(!isOpen)}
-          aria-label="Abrir menu"
+          aria-expanded={isOpen}
+          aria-label={isOpen ? "Fechar menu" : "Abrir menu"}
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -99,7 +100,7 @@ export default function Navbar() {
               Início
             </NavLink>
             <NavLink
-              to="/clinicas"
+              to="/clinicas/"
               className={({ isActive }) => navClass(isActive)}
               onClick={() => setIsOpen(false)}
             >

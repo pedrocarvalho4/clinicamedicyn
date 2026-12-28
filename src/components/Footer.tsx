@@ -6,7 +6,7 @@ export default function Footer() {
         {/* Logo */}
         <div className="flex-shrink-0">
           <img
-            src="/cm-logo-completo.png"
+            src="/cm-logo-completo.webp" width={1200} height={593}
             alt="Clínica Medicyn"
             className="h-10 md:h-12 w-auto object-contain opacity-80"
           />

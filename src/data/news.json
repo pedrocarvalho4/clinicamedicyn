@@ -7,7 +7,7 @@
     "content": "Hoje assinala-se o Dia Mundial da Saúde, uma data dedicada à promoção da literacia em saúde, da prevenção e do acesso a cuidados de qualidade. Na Clínica Medicyn, acreditamos numa abordagem próxima, rigorosa e centrada em cada pessoa.",
     "category": "health",
     "mediaType": "image",
-    "image": "/images/news/dia-mundial-da-saude.png",
+    "image": "/images/news/dia-mundial-da-saude.webp",
     "isPublished": true,
     "featured": true
   },
@@ -19,7 +19,7 @@
     "content": "Nesta época especial, a Clínica Medicyn deseja uma Páscoa serena e feliz a todos os pacientes, famílias e colaboradores.",
     "category": "holiday",
     "mediaType": "image",
-    "image": "/images/news/pascoa-2026.png",
+    "image": "/images/news/pascoa-2026.webp",
     "isPublished": true
   },
   {
@@ -30,7 +30,7 @@
     "content": "Em abril de 2026, Alexandra Queirós, higienista oral da Clínica Medicyn, esteve no programa Praça da Alegria, da RTP, onde partilhou a importância de manter bons hábitos de higiene oral ao longo do dia a dia. Durante a sua participação, destacou temas como a prevenção, a escovagem adequada e a relevância do acompanhamento regular para preservar a saúde oral. Esta presença reflete o compromisso da Clínica Medicyn com a promoção de informação clara, útil e acessível junto da população.",
     "category": "clinic",
     "mediaType": "image",
-    "image": "/images/news/alexandra-queiros-praca-alegria.jpg",
+    "image": "/images/news/alexandra-queiros-praca-alegria.webp",
     "isPublished": true,
     "featured": true
   },
@@ -42,13 +42,13 @@
     "content": "Em abril de 2026, o Prof. Dr. Davide Carvalho, da Clínica Medicyn, participou no programa Consultório, do Porto Canal, para abordar a Doença de Cushing. Ao longo da sua intervenção, explicou alguns dos principais sinais associados a esta patologia, a importância do diagnóstico atempado e a necessidade de acompanhamento clínico especializado. Esta participação reforça o contributo da Clínica Medicyn na divulgação de informação médica credível e relevante para a comunidade.",
     "category": "clinic",
     "mediaType": "image",
-    "image": "/images/news/davide-carvalho-porto-canal.png",
+    "image": "/images/news/davide-carvalho-porto-canal.webp",
     "isPublished": true,
     "featured": true
   },
   {
     "category": "holiday",
-    "image": "/cm-logo-completo.png",
+    "image": "/cm-logo-completo.webp",
     "imageAlt": "Logótipo da Clínica Medicyn",
     "id": "boas-festas-2026",
     "title": "A equipa da Clínica Medicyn deseja-lhe Boas Festas",
@@ -61,7 +61,7 @@
   },
   {
     "category": "event",
-    "image": "/images/news/davide-carvalho.jpg",
+    "image": "/images/news/davide-carvalho.webp",
     "imageAlt": "Retrato do Dr. Davide Carvalho",
     "id": "davide-carvalho-congresso-portugues-obesidade-2026",
     "title": "Dr. Davide Carvalho no 30.º Congresso Português de Obesidade",
@@ -73,7 +73,7 @@
   },
   {
     "category": "event",
-    "image": "/images/news/davide-carvalho.jpg",
+    "image": "/images/news/davide-carvalho.webp",
     "imageAlt": "Retrato do Dr. Davide Carvalho",
     "id": "davide-carvalho-congresso-spcna-2026",
     "title": "Dr. Davide Carvalho no 20.º Congresso da SPCNA",
@@ -85,7 +85,7 @@
   },
   {
     "category": "event",
-    "image": "/images/news/davide-carvalho.jpg",
+    "image": "/images/news/davide-carvalho.webp",
     "imageAlt": "Retrato do Dr. Davide Carvalho",
     "id": "davide-carvalho-flaso-2026",
     "title": "Dr. Davide Carvalho no Congresso Latino-Americano de Obesidade",
@@ -97,7 +97,7 @@
   },
   {
     "category": "event",
-    "image": "/images/news/davide-carvalho.jpg",
+    "image": "/images/news/davide-carvalho.webp",
     "imageAlt": "Retrato do Dr. Davide Carvalho",
     "id": "davide-carvalho-congresso-hipertensao-2026",
     "title": "Dr. Davide Carvalho moderou mesa-redonda sobre diabetes",
@@ -115,7 +115,7 @@
     "content": "Alexandra Queirós assumiu a presidência da comissão organizadora do 25.º Congresso da Associação Portuguesa de Higienistas Orais (APHO), realizado nos dias 23, 24 e 25 de abril de 2026, no Taguspark, em Oeiras. O congresso contou com a participação de mais de 250 higienistas orais, palestrantes de diferentes áreas e representantes da indústria farmacêutica e não farmacêutica. A coordenação de toda a organização esteve a cargo de Alexandra Queirós, apoiada por uma equipa dedicada, contribuindo para a concretização de um evento de referência na área da saúde oral em Portugal.",
     "category": "event",
     "mediaType": "image",
-    "image": "/images/news/alexandra-queiros-congresso-apho-2026.jpg",
+    "image": "/images/news/alexandra-queiros-congresso-apho-2026.webp",
     "isPublished": true
   }
 ]

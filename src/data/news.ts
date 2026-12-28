@@ -26,3 +26,39 @@ export interface NewsItem {
 }
 
 export const newsItems: NewsItem[] = newsData as NewsItem[];
+
+export function formatDate(date: string) {
+  return new Intl.DateTimeFormat("pt-PT", {
+    timeZone: "UTC",
+    day: "2-digit",
+    month: "long",
+    year: "numeric",
+  }).format(new Date(date));
+}
+
+export function getYouTubeEmbedUrl(url: string) {
+  try {
+    const parsedUrl = new URL(url);
+
+    if (parsedUrl.hostname.includes("youtube.com")) {
+      const videoId = parsedUrl.searchParams.get("v");
+      return videoId ? `https://www.youtube.com/embed/${videoId}` : url;
+    }
+
+    if (parsedUrl.hostname.includes("youtu.be")) {
+      const videoId = parsedUrl.pathname.replace("/", "");
+      return videoId ? `https://www.youtube.com/embed/${videoId}` : url;
+    }
+
+    return url;
+  } catch {
+    return url;
+  }
+}
+
+export const categories: Record<NewsCategory, string> = {
+  health: "Saúde", campaign: "Campanha", holiday: "Celebração", event: "Evento", clinic: "Clínica",
+};
+
+export const publishedNews = newsItems.filter(item => item.isPublished)
+  .sort((a, b) => b.date.localeCompare(a.date));
